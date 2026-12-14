@@ -884,103 +884,127 @@ window.TRIP = {
   ],
   "rate": 8.3,
   "costs": [
-    {
-      "cat": "항공",
-      "item": "대한항공(구 아시아나) 인천↔나하 왕복 (4인)",
-      "krw": 3798000,
-      "status": "paid",
-      "note": "e-ticket 1인 949,500원 × 4"
-    },
-    {
-      "cat": "숙박",
-      "item": "호텔 컬렉티브 수페리어 트윈 2실 × 4박",
-      "krw": 2480878,
-      "status": "paid",
-      "note": "조식 포함, 12/16 15:00 이후 환불불가"
-    },
+    
+    
     {
       "cat": "렌터카",
       "item": "ORIX 토요타 노아 8인승 (12/23~27)",
       "jpy": 42264,
       "status": "onsite",
-      "note": "현장결제. 차량·대인대물 면책 자기부담 0엔(유리·타이어·차체 하부·지붕 파손은 제외), 12/16 18:30까지 무료취소"
+      "note": "현장결제. 차량·대인대물 면책 자기부담 0엔(유리·타이어·차체 하부·지붕 파손은 제외), 12/16 18:30까지 무료취소",
+      "day": 1
     },
     {
       "cat": "골프",
       "item": "12/24 더 서던 링크스 (26,640엔 × 4)",
       "jpy": 106560,
       "status": "onsite",
-      "note": "점심 보조 포함. 23,346엔(세전) + 소비세 2,334 + 골프장이용세 960 = 26,640엔 (플랜 공식 확인). 총액이 실제 지불액"
+      "note": "점심 보조 포함. 23,346엔(세전) + 소비세 2,334 + 골프장이용세 960 = 26,640엔 (플랜 공식 확인). 총액이 실제 지불액",
+      "day": 2
     },
     {
       "cat": "골프",
       "item": "12/25 카누차 (25,000엔 × 4)",
       "jpy": 100000,
       "status": "onsite",
-      "note": "예약 화면 확인: 21,814엔 + 소비세 2,181 + 골프장이용세 960 + 기타 45 = 25,000엔. 셀프 스루, 점심(용궁) 포함"
+      "note": "예약 화면 확인: 21,814엔 + 소비세 2,181 + 골프장이용세 960 + 기타 45 = 25,000엔. 셀프 스루, 점심(용궁) 포함",
+      "day": 3
     },
     {
       "cat": "골프",
       "item": "12/27 오키나와CC (32,090엔 × 4)",
       "jpy": 128360,
       "status": "onsite",
-      "note": "예약 확정: 28,405엔 + 소비세 2,840 + 골프장이용세 800 + 기타 45 = 32,090엔/인. 셀프 스루, 점심 보조 포함, 로커 별도"
+      "note": "예약 확정: 28,405엔 + 소비세 2,840 + 골프장이용세 800 + 기타 45 = 32,090엔/인. 셀프 스루, 점심 보조 포함, 로커 별도",
+      "day": 5
     },
     {
       "cat": "관광",
       "item": "슈리성 정전 (1,000엔 × 4)",
       "jpy": 4000,
       "status": "onsite",
-      "note": "정전 내부 시간지정 예약 필수(공식 확인, 성인 1,000엔). 결제 여부 확인"
+      "note": "정전 내부 시간지정 예약 필수(공식 확인, 성인 1,000엔). 결제 여부 확인",
+      "day": 2
     },
     {
       "cat": "관광",
       "item": "츄라우미 수족관 입장료 (2,180엔 × 4)",
       "jpy": 8720,
       "status": "est",
-      "note": "공식 확인: 성인 2,180엔 × 4, 12월 연중 개관"
+      "note": "공식 확인: 성인 2,180엔 × 4, 12월 연중 개관",
+      "day": 3
     },
     {
       "cat": "차량",
       "item": "호텔 주차 (1,800엔 × 4박)",
       "jpy": 7200,
       "status": "onsite",
-      "note": "체크아웃 시 정산"
+      "note": "체크아웃 시 정산",
+      "day": 5
     },
     {
       "cat": "차량",
       "item": "주유 (만땅 반납)",
       "jpy": 5500,
       "status": "est",
-      "note": "예상"
+      "note": "예상",
+      "day": 5
     },
     {
       "cat": "차량",
       "item": "고속도로 통행료 (12/25 왕복)",
       "jpy": 3010,
       "status": "est",
-      "note": "NEXCO 공식(현금): 나하IC→기노자IC 1,400 + 쿄다IC→나하IC 1,610. ETC 사용 시 900+1,040=1,940엔. ORIX ETC 카드 대여 문의 필요"
+      "note": "NEXCO 공식(현금): 나하IC→기노자IC 1,400 + 쿄다IC→나하IC 1,610. ETC 사용 시 900+1,040=1,940엔. ORIX ETC 카드 대여 문의 필요",
+      "day": 3
     },
     {
       "cat": "식비",
-      "item": "저녁 4회 (첫날 국제거리 워크인·스미도코로·우후야·류큐노우시)",
-      "jpy": 95000,
+      "item": "저녁 · 국제거리",
+      "jpy": 23750,
       "status": "est",
-      "note": "기존 일정표 범위 8만~11만엔의 중간값"
+      "note": "저녁 4회 합계 예상 95,000엔을 똑같이 나눈 값",
+      "day": 1
+    },
+    {
+      "cat": "식비",
+      "item": "저녁 · 스미도코로",
+      "jpy": 23750,
+      "status": "est",
+      "note": "저녁 4회 합계 예상 95,000엔을 똑같이 나눈 값",
+      "day": 2
+    },
+    {
+      "cat": "식비",
+      "item": "저녁 · 우후야",
+      "jpy": 23750,
+      "status": "est",
+      "note": "저녁 4회 합계 예상 95,000엔을 똑같이 나눈 값",
+      "day": 3
+    },
+    {
+      "cat": "식비",
+      "item": "저녁 · 류큐노우시",
+      "jpy": 23750,
+      "status": "est",
+      "note": "저녁 4회 합계 예상 95,000엔을 똑같이 나눈 값",
+      "day": 4
     },
     {
       "cat": "식비",
       "item": "점심·간식 (라이카무 푸드코트 등)",
       "jpy": 14000,
       "status": "est",
-      "note": "예상"
+      "note": "예상",
+      "day": 4
     },
     {
       "cat": "관광",
       "item": "나카구스쿠 성터 입장료 (500엔 × 4)",
       "jpy": 2000,
       "status": "est",
-      "note": "공식 확인: 성인 500엔 (2026년 현재). 현장 결제"
+      "note": "공식 확인: 성인 500엔 (2026년 현재). 현장 결제",
+      "day": 4
     }
   ]
 };
@@ -1423,24 +1447,20 @@ window.ROUTES = {"orix>airport":{"km":5.9,"min":11,"coords":[[26.16599,127.66892
   var rate = T.rate;
   function showCost(){ setTab(T.days.length + 1, 'v-cost'); renderCost(); }
   function renderCost(){
-    var paid = 0, on = 0, est = 0;
-    T.costs.forEach(function(c){ if (c.krw) paid += c.krw; if (c.jpy && c.status === 'onsite') on += c.jpy; if (c.jpy && c.status === 'est') est += c.jpy; });
-    var conf = paid + on * rate, tot = paid + (on + est) * rate;
+    var list = T.costs.filter(function(c){ return c.day; });
+    var total = list.reduce(function(a, c){ return a + c.jpy; }, 0);
     var h = '<div class="rate">환율 1엔 = <input id="rt" type="number" inputmode="decimal" step="0.05" value="' + rate + '"> 원</div><div class="sum">' +
-      '<div class="sc big"><div class="l">예약 확정 총액</div><div class="v">' + won(conf) + '</div><div class="s">결제 완료 ' + won(paid) + ' + 현장결제 ' + yen(on) + ' · 1인당 약 ' + won(conf / 4) + '</div></div>' +
-      '<div class="sc alt"><div class="l">총 예상 경비 (확정 + 예상 지출)</div><div class="v">' + won(tot) + '</div><div class="s">1인당 약 ' + won(tot / 4) + ' · 식비·주유·통행료 예상 ' + yen(est) + ' 포함</div></div>' +
-      '<div class="sc"><div class="l">현장결제 확정</div><div class="v">' + yen(on) + '</div><div class="s">≈ ' + won(on * rate) + '</div></div>' +
-      '<div class="sc"><div class="l">엔화 준비 (최소)</div><div class="v">' + yen(on + est) + '</div><div class="s">카드 가능분 포함</div></div></div>' +
-      '<div class="warnbox">골프는 예약 화면 \'총액\'(세전+소비세+골프장이용세)이 실제 지불액이에요. 로커·음료·그늘집은 포함되지 않았어요.</div>';
-    var groups = { paid: '결제 완료', onsite: '현장결제 (금액 확정)', est: '예상 (확인 필요)' };
-    ['paid', 'onsite', 'est'].forEach(function(s){
-      var items = T.costs.filter(function(c){ return c.status === s; });
-      h += '<div class="card"><h3>' + groups[s] + ' · ' + items.length + '건</h3>';
+      '<div class="sc big"><div class="l">현지에서 낼 돈 (4명, 계획)</div><div class="v">' + yen(total) + ' ≈ ' + won(total * rate) + '</div><div class="s">1인당 약 ' + yen(total / 4) + ' · 항공·숙박 제외</div></div></div>';
+    T.days.forEach(function(d){
+      var items = list.filter(function(c){ return c.day === d.no; });
+      var sub = items.reduce(function(a, c){ return a + c.jpy; }, 0);
+      h += '<div class="card"><h3>DAY ' + d.no + ' · ' + esc(d.date) + '</h3>';
       items.forEach(function(c){
-        h += '<div class="ci"><div class="a"><span class="cat">' + esc(c.cat) + '</span>' + esc(c.item) + '<small>' + esc(c.note) + '</small></div><div class="p">' + (c.krw ? won(c.krw) : yen(c.jpy) + '<small>≈ ' + won(c.jpy * rate) + '</small>') + '</div></div>';
+        h += '<div class="ci"><div class="a">' + esc(c.item) + (c.status === 'est' ? '<small>예상</small>' : '') + '</div><div class="p">' + yen(c.jpy) + '<small>≈ ' + won(c.jpy * rate) + '</small></div></div>';
       });
-      h += '</div>';
+      h += '<div class="ci"><div class="a">소계</div><div class="p">' + yen(sub) + '<small>≈ ' + won(sub * rate) + '</small></div></div></div>';
     });
+    h += '<div class="warnbox">\'예상\'은 실제와 달라질 수 있어요. 쇼핑, 골프장 로커·음료, 관광지 주차비는 넣지 않았어요.</div>';
     $('v-cost').innerHTML = h;
     $('rt').onchange = function(e){ var v = parseFloat(e.target.value); if (v > 0) { rate = v; renderCost(); } };
   }
